@@ -1,0 +1,2 @@
+/usr/bin/ar qc libchat_common.a CMakeFiles/chat_common.dir/src/protocol.cpp.o
+/usr/bin/ranlib libchat_common.a
